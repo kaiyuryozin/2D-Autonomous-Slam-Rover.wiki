@@ -1,6 +1,6 @@
 ### Welcome to the 2D-Autonomous-Slam-Rover wiki!
 ## 2D Autonomous Slam Rover
-### 2D Slam Bot　2D自律スラムローバー  
+### 2D Slam Bot　　　2D自律スラムローバー  
 
 * skid steer drive : スキッドステア駆動、
 * gmapping : gマッピング、
