@@ -40,7 +40,7 @@ source devel/setup.bash
 roslaunch gslambot gmaprobot.launch model：= /urdf/gmapbot.xacro
 ```
 
-###キーボードを使ってロボットを動かす場合は、次のノードを実行します。
+### キーボードを使ってロボットを動かす場合は、次のノードを実行します。
 ```
 rosrun teleop_twist_keyboard teleop_twist_keyboard.py
 ```
