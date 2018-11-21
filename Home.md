@@ -31,7 +31,7 @@ git clone https://github.com/YuCodes/2DAutoSlambot/edit/master/README.md
 catkin_make
 ```
 
-## bashrcで追加していない場合は、ワークスペースフォルダのソースにする。
+## bashrcで追加していない場合は、ワークスペースフォルダをソースする。
 ```
 source devel/setup.bash
 ```
